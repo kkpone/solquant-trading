@@ -1,0 +1,26 @@
+{
+  "name": "solquant",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SolQuant — Solana DEX Strategy Backtester, LP Fee-vs-IL Planner & Basis/Execution Risk Terminal powered by CoinGecko API + Solana Mainnet RPC",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/quant.test.js",
+    "backtest": "node scripts/run-backtest.js",
+    "build:docs": "node scripts/build-docs.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "solana",
+    "coingecko",
+    "trading",
+    "backtester",
+    "lp-planner",
+    "impermanent-loss",
+    "defi",
+    "xstocks"
+  ],
+  "license": "MIT"
+}
